@@ -8,13 +8,39 @@
 
 をそれぞれ説明していく。
 
-## `BB2D_Init`関数
+## Init関数
 
-## `BB2D_Connect`関数
+```c
+int BB2D_Init();
+```
 
-## `BB2D_Disconnect`関数
+libusbの初期化や、コンテキストの作成、
+BB2Driverの内部で使用する変数の初期化を行う。
 
-## `BB2D_Exit`関数
+
+## Connect関数
+
+```c
+int BB2D_Connect();
+```
+
+ビュートバランサー2との接続を試みる。
+
+## Disconnect関数
+
+```c
+int BB2D_Disconnect();
+```
+
+ビュートバランサー2との切断を試みる。
+
+## Exit関数
+
+```c
+int BB2D_Exit();
+```
+
+コンテキストの破棄や、libusbの終了処理を行う。
 
 ## Read関数群
 
