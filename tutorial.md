@@ -14,16 +14,16 @@
 
 利用する上で必要となる関数を呼び出すソースコードを以下に示す。
 
-<pre class="prettyprint linenums:">
-  #include <bb2d.h>
+```c
+#include <bb2d.h>                   //BB2Driverを利用するにはbb2d.hのインクルードが必要
 
-  int main() {
-    if (BB2D_Init()) return 1;
-    if (BB2D_Connect()) return 1;
+int main() {
+  if (BB2D_Init()) return 1;        //BB2Driverの内部で利用している変数の初期化等
+  if (BB2D_Connect()) return 1;     //ビュートバランサー2との接続を試みる
 
-    if (BB2D_Disconnect()) return 1;
-    if (BB2D_Exit()) return 1;
+  if (BB2D_Disconnect()) return 1;  //ビューとバランサー2との接続を切断する
+  if (BB2D_Exit()) return 1;        //終了処理
 
-    return 0;
-  }
-</pre>
+  return 0;
+}
+```
