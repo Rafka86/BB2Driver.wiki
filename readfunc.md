@@ -168,8 +168,7 @@ double BB2D_GetDouble(const unsigned short addr);
 int BB2D_ReadChar(const unsigned short addr, char* out);
 ```
 
-ビュートバランサーのメモリマップの指定したアドレスから値をchar型として読み出す．
-通信を行う。
+ビュートバランサーのメモリマップの指定したアドレスから、`char`型の値を通信で読み出す．
 
 引数は、
 * `const unsigned short addr`：メモリマップの読み出しアドレス。
@@ -180,113 +179,125 @@ int BB2D_ReadChar(const unsigned short addr, char* out);
 * `EXIT_FAILURE`：いくつかの原因が考えられるので，同時に出力されるログに注意する．
   - Init関数が実行されていない。
   - 指定したアドレスが領域外参照になっている．
-  - 指定したアドレスのデータ型がchar型ではない．
+  - 指定したアドレスのデータ型が`char`型ではない．
 * その他：USB通信に失敗した。詳細はエラーログを参照せよ。
 
-## GetUChar関数
+## ReadUChar関数
 
 ```c
-unsigned char BB2D_GetUChar(const unsigned short addr);
+int BB2D_ReadUChar(const unsigned short addr, unsigned char* out);
 ```
 
-ローカルのメモリマップの指定したアドレスから値をunsigned char型として読み出す．
+ビュートバランサーのメモリマップの指定したアドレスから、`unsigned char`型の値を通信で読み出す．
 
 引数は、
 * `const unsigned short addr`：メモリマップの読み出しアドレス。
+* `unsigned char* out`：読み出した値を格納する変数のポインタ。
 
-戻り値は，読み出した値と失敗した場合はエラーコード。
-ただしこの仕様は良くないので近日変更予定。
+戻り値は，関数の実行の成否。
 * `EXIT_SUCCESS`：処理が問題なく終了した．
 * `EXIT_FAILURE`：いくつかの原因が考えられるので，同時に出力されるログに注意する．
+  - Init関数が実行されていない。
   - 指定したアドレスが領域外参照になっている．
-  - 指定したアドレスのデータ型がunsigned char型ではない．
+  - 指定したアドレスのデータ型が`unsigned char`型ではない．
+* その他：USB通信に失敗した。詳細はエラーログを参照せよ。
 
-## GetShort関数
+## ReadShort関数
 
 ```c
-short BB2D_GetShort(const unsigned short addr);
+int BB2D_ReadShort(const unsigned short addr, short* out);
 ```
 
-ローカルのメモリマップの指定したアドレスから値をshort型として読み出す．
+ビュートバランサーのメモリマップの指定したアドレスから、`short`型の値を通信で読み出す．
 
 引数は、
 * `const unsigned short addr`：メモリマップの読み出しアドレス。
+* `short* out`：読み出した値を格納する変数のポインタ。
 
-戻り値は，読み出した値と失敗した場合はエラーコード。
-ただしこの仕様は良くないので近日変更予定。
+戻り値は，関数の実行の成否。
 * `EXIT_SUCCESS`：処理が問題なく終了した．
 * `EXIT_FAILURE`：いくつかの原因が考えられるので，同時に出力されるログに注意する．
+  - Init関数が実行されていない。
   - 指定したアドレスが領域外参照になっている．
-  - 指定したアドレスのデータ型がshort型ではない．
+  - 指定したアドレスのデータ型が`short`型ではない．
+* その他：USB通信に失敗した。詳細はエラーログを参照せよ。
 
-## GetUShort関数
+## ReadUShort関数
 
 ```c
-unsigned short BB2D_GetUShort(const unsigned short addr);
+int BB2D_ReadUShort(const unsigned short addr, unsigned short* out);
 ```
 
-ローカルのメモリマップの指定したアドレスから値をunsigned short型として読み出す．
+ビュートバランサーのメモリマップの指定したアドレスから、`unsigned short`型の値を通信で読み出す．
 
 引数は、
 * `const unsigned short addr`：メモリマップの読み出しアドレス。
+* `unsigned short* out`：読み出した値を格納する変数のポインタ。
 
-戻り値は，読み出した値と失敗した場合はエラーコード。
-ただしこの仕様は良くないので近日変更予定。
+戻り値は，関数の実行の成否。
 * `EXIT_SUCCESS`：処理が問題なく終了した．
 * `EXIT_FAILURE`：いくつかの原因が考えられるので，同時に出力されるログに注意する．
+  - Init関数が実行されていない。
   - 指定したアドレスが領域外参照になっている．
-  - 指定したアドレスのデータ型がunsgined short型ではない．
+  - 指定したアドレスのデータ型が`unsigned short`型ではない．
+* その他：USB通信に失敗した。詳細はエラーログを参照せよ。
 
-## GetLong関数
+## ReadLong関数
 
 ```c
-long BB2D_GetLong(const unsigned short addr);
+int BB2D_ReadLong(const unsigned short addr, long* out);
 ```
 
-ローカルのメモリマップの指定したアドレスから値をlong型として読み出す．
+ビュートバランサーのメモリマップの指定したアドレスから、`long`型の値を通信で読み出す．
 
 引数は、
 * `const unsigned short addr`：メモリマップの読み出しアドレス。
+* `long* out`：読み出した値を格納する変数のポインタ。
 
-戻り値は，読み出した値と失敗した場合はエラーコード。
-ただしこの仕様は良くないので近日変更予定。
+戻り値は，関数の実行の成否。
 * `EXIT_SUCCESS`：処理が問題なく終了した．
 * `EXIT_FAILURE`：いくつかの原因が考えられるので，同時に出力されるログに注意する．
+  - Init関数が実行されていない。
   - 指定したアドレスが領域外参照になっている．
-  - 指定したアドレスのデータ型がlong型ではない．
+  - 指定したアドレスのデータ型が`long`型ではない．
+* その他：USB通信に失敗した。詳細はエラーログを参照せよ。
 
-## GetULong関数
+## ReadULong関数
 
 ```c
-unsigned long BB2D_GetULong(const unsigned short addr);
+int BB2D_ReadULong(const unsigned short addr, unsigned long* out);
 ```
 
-ローカルのメモリマップの指定したアドレスから値をunsigned long型として読み出す．
+ビュートバランサーのメモリマップの指定したアドレスから、`unsigned long`型の値を通信で読み出す．
 
 引数は、
 * `const unsigned short addr`：メモリマップの読み出しアドレス。
+* `unsgined long* out`：読み出した値を格納する変数のポインタ。
 
-戻り値は，読み出した値と失敗した場合はエラーコード。
-ただしこの仕様は良くないので近日変更予定。
+戻り値は，関数の実行の成否。
 * `EXIT_SUCCESS`：処理が問題なく終了した．
 * `EXIT_FAILURE`：いくつかの原因が考えられるので，同時に出力されるログに注意する．
+  - Init関数が実行されていない。
   - 指定したアドレスが領域外参照になっている．
-  - 指定したアドレスのデータ型がunsigned long型ではない．
+  - 指定したアドレスのデータ型が`unsigned long`型ではない．
+* その他：USB通信に失敗した。詳細はエラーログを参照せよ。
 
-## GetDouble関数
+## ReadDouble関数
 
 ```c
-double BB2D_GetDouble(const unsigned short addr);
+int BB2D_GetDouble(const unsigned short addr, double* out);
 ```
 
-ローカルのメモリマップの指定したアドレスから値をdouble型として読み出す．
+ビュートバランサーのメモリマップの指定したアドレスから、`double`型の値を通信で読み出す．
 
 引数は、
 * `const unsigned short addr`：メモリマップの読み出しアドレス。
+* `double* out`：読み出した値を格納する変数のポインタ。
 
-戻り値は，読み出した値と失敗した場合はエラーコード。
-ただしこの仕様は良くないので近日変更予定。
+戻り値は，関数の実行の成否。
 * `EXIT_SUCCESS`：処理が問題なく終了した．
 * `EXIT_FAILURE`：いくつかの原因が考えられるので，同時に出力されるログに注意する．
+  - Init関数が実行されていない。
   - 指定したアドレスが領域外参照になっている．
-  - 指定したアドレスのデータ型がdouble型ではない．
+  - 指定したアドレスのデータ型が`double`型ではない．
+* その他：USB通信に失敗した。詳細はエラーログを参照せよ。
