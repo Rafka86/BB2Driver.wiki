@@ -285,7 +285,7 @@ int BB2D_ReadULong(const unsigned short addr, unsigned long* out);
 ## ReadDouble関数
 
 ```c
-int BB2D_GetDouble(const unsigned short addr, double* out);
+int BB2D_ReadDouble(const unsigned short addr, double* out);
 ```
 
 ビュートバランサーのメモリマップの指定したアドレスから、`double`型の値を通信で読み出す．
