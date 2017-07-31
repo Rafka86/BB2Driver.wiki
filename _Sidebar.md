@@ -7,3 +7,4 @@
 * [Write関数](https://github.com/Rafka86/BB2Driver/wiki/writefunc)<br>
 
 #### [更新履歴](https://github.com/Rafka86/BB2Driver/wiki/history)<br>
+#### [更新予定](https://github.com/Rafka86/BB2Driver/wiki/future)<br>
